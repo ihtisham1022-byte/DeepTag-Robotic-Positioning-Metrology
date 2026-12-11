@@ -1,0 +1,1 @@
+Reported tables: Double anonymized mansucript(1).pdf. Figures: SHAMIxPICARIELLO_STATIC_DATA_MANUSCRIPT (2)(1).zip. Code: newly prepared reference implementation. Original data and scripts unavailable.
